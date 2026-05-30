@@ -5,4 +5,4 @@ This wiki will outline the preproduction, production and postproduction in the m
 _-Nightstar91_
 
 
-### **To navigate, use the sidebar to see specific sections** --------------------------------------------------------------------------------------->
+**To navigate, use the sidebar to see specific sections** --------------------------------------------------------------------------------------->
